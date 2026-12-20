@@ -98,4 +98,3 @@ Desenvolvedor Python & JavaScript — focado em sistemas de gestão, automação
 
 GitHub: @srfernandes777-pixel
 Contato / Demonstração: https://ggpd.com.br
-Meus jogos, livros e criações: https://play.ggpd.com.br
