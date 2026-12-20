@@ -83,11 +83,23 @@ Problemas reais encontrados durante o desenvolvimento e como foram solucionados:
 
 ## 📸 Galeria de Telas (Dados Fictícios)
 
+### Sistema da empresa
+
 | Painel Principal | Gestão de Veículos | Emissão de Documentos |
 |---|---|---|
-| Em breve | Em breve | Em breve |
+| ![Painel Principal](docs/images/painel-principal.png) | ![Gestão de Veículos](docs/images/gestao-veiculos.png) | ![Emissão de Documentos](docs/images/emissao-documentos.png) |
 
-*Capturas com dados fictícios entram aqui, na pasta `docs/images/`.*
+| Rotas e Escala | Telemetria |
+|---|---|
+| ![Rotas e Escala](docs/images/rotas-telemetria.png) | ![Telemetria](docs/images/telemetria-extra.png) |
+
+### App do motorista
+
+| Início | Abastecimento | Coletas | Meu Painel |
+|---|---|---|---|
+| ![Início do motorista](docs/images/motorista-inicio.png) | ![Abastecimento](docs/images/motorista-combustivel.png) | ![Coletas](docs/images/motorista-rotas.png) | ![Meu painel](docs/images/motorista-painel.png) |
+
+*Capturas do modo demonstração, com empresa, veículos, motoristas e clientes fictícios.*
 
 ---
 
