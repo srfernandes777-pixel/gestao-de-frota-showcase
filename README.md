@@ -67,7 +67,35 @@ Sistema projetado para rodar na empresa sem depender de internet para o essencia
 
 ---
 
+## 🛠️ Decisões Técnicas & Desafios Resolvidos
+
+Problemas reais encontrados durante o desenvolvimento e como foram solucionados:
+
+**Padronização e geração de documentos (MTR / BMs):**
+- Desafio: garantir consistência no formato e nos dados ao gerar relatórios operacionais sem travar a interface do usuário.
+- Solução: separação da geração de PDFs/relatórios em uma camada dedicada de serviço, com validação prévia dos campos obrigatórios.
+
+**Desempenho e baixo consumo de recursos:**
+- Desafio: manter o sistema responsivo mesmo em máquinas de escritório modestas ou com grande volume de registros.
+- Solução: paginação no backend, consultas otimizadas e carregamento sob demanda nos módulos mais pesados.
+
+---
+
+## 📸 Galeria de Telas (Dados Fictícios)
+
+| Painel Principal | Gestão de Veículos | Emissão de Documentos |
+|---|---|---|
+| Em breve | Em breve | Em breve |
+
+*Capturas com dados fictícios entram aqui, na pasta `docs/images/`.*
+
+---
+
 ## 👨‍💻 Autor
 
-**Daniel Alves Fernandes** — Dev Python & JS, criador do GGPD.
+**Daniel Alves Fernandes**
+Desenvolvedor Python & JavaScript — focado em sistemas de gestão, automação com IA e ferramentas desktop.
+
+GitHub: @srfernandes777-pixel
+Contato / Demonstração: https://ggpd.com.br
 Meus jogos, livros e criações: https://play.ggpd.com.br
